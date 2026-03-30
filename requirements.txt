@@ -1,0 +1,11 @@
+google-genai
+Pillow
+pillow-heif
+pandas
+openpyxl
+msal
+requests
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+reportlab

@@ -1,0 +1,27 @@
+# API Keys & Credentials — NEVER push these
+config.py
+config_gdrive.py
+google_credentials.json
+output/.token_cache.json
+output/google_token.json
+
+# Output & Progress files
+output/
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Conda/pip
+*.egg-info/
+dist/
+build/
